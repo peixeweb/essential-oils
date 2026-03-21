@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+                            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+  <!-- Página inicial -->
+  <url>
+    <loc>https://peixeweb.github.io/essential-oils/</loc>
+    <lastmod>2026-03-21T12:30:43+00:00</lastmod>
+  </url>
+
+  <!-- Página 2 -->
+  <url>
+    <loc>https://peixeweb.github.io/essential-oils/pagina-2.html</loc>
+    <lastmod>2026-03-21T12:30:43+00:00</lastmod>
+  </url>
+
+  <!-- Página 3 -->
+  <url>
+    <loc>https://peixeweb.github.io/essential-oils/pagina-3.html</loc>
+    <lastmod>2026-03-21T12:30:43+00:00</lastmod>
+  </url>
+
+</urlset>
