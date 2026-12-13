@@ -230,10 +230,31 @@
 
   /* legal */
   .legal{border-top:1px solid rgba(157,184,154,.18);padding:76px 0 84px}
-  .legal-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:44px;align-items:start}
-  .legal-doc{scroll-margin-top:28px}
-  .legal-doc h3{font-size:1.9rem;color:var(--gold-soft);margin-bottom:6px}
-  .legal-doc .updated{color:var(--sage);font-size:.88rem;margin-bottom:22px}
+  .legal-grid{display:grid;grid-template-columns:1fr;gap:20px;margin-top:40px;max-width:900px}
+  .legal-doc{
+    scroll-margin-top:24px;border:1px solid var(--line);border-radius:20px;
+    background:linear-gradient(150deg,var(--pine-2),#08170e 75%);
+    overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.35);
+  }
+  .legal-doc.open{border-color:rgba(217,164,65,.55)}
+  .legal-toggle{
+    width:100%;background:none;border:none;color:var(--cream);cursor:pointer;
+    display:flex;align-items:center;justify-content:space-between;gap:18px;
+    text-align:left;padding:24px 26px;min-height:76px;font-family:var(--sans);
+  }
+  .legal-toggle:active{background:rgba(217,164,65,.08)}
+  .legal-toggle-text{display:block}
+  .legal-title{display:block;font-family:var(--serif);font-size:1.9rem;font-weight:600;line-height:1.15;color:var(--gold-soft)}
+  .legal-doc .updated{display:block;color:var(--sage);font-size:.88rem;margin-top:4px}
+  .legal-icon{
+    flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;
+    border:1px solid rgba(217,164,65,.5);background:rgba(217,164,65,.12);
+    color:var(--gold-soft);font-size:1.6rem;font-weight:300;line-height:1;
+    transition:transform .3s ease;
+  }
+  .legal-doc.open .legal-icon{transform:rotate(45deg)}
+  .legal-body{max-height:0;overflow:hidden;transition:max-height .45s ease}
+  .legal-body-inner{padding:2px 26px 28px;border-top:1px solid rgba(157,184,154,.16)}
   .legal-doc h4{font-family:var(--serif);font-size:1.22rem;font-weight:600;color:var(--cream);margin:24px 0 6px}
   .legal-doc p,.legal-doc li{color:var(--muted);font-size:.94rem}
   .legal-doc ul{margin:6px 0 6px 20px}
@@ -267,7 +288,10 @@
     .hero{padding:48px 0 72px}
     .hero-grid,.familiar-grid,.offer-card,.legal-grid{grid-template-columns:1fr}
     .legal{padding:60px 0 68px}
-    .legal-grid{gap:48px}
+    .legal-grid{gap:16px;margin-top:32px}
+    .legal-toggle{padding:20px;min-height:72px}
+    .legal-title{font-size:1.6rem}
+    .legal-body-inner{padding:2px 20px 24px}
     .hero-art{max-width:560px}
     .familiar-photo{position:static}
     .ritual-grid{grid-template-columns:1fr 1fr}
@@ -306,7 +330,7 @@
   @media (prefers-reduced-motion:reduce){
     html{scroll-behavior:auto}
     .js .reveal{opacity:1;transform:none;transition:none}
-    .btn,.sticky-bar{transition:none}
+    .btn,.sticky-bar,.legal-body,.legal-icon{transition:none}
   }
 </style>
 </head>
@@ -529,15 +553,21 @@
 
 <section class="legal" aria-label="Terms of Use and Privacy Policy">
   <div class="wrap">
-    <div class="reveal">
+    <div>
       <p class="eyebrow">Legal</p>
       <h2>Terms &amp; <em>privacy</em></h2>
-      <p class="lead">The rules for using this website and buying the e-book, and how your information is handled.</p>
+      <p class="lead">The rules for using this website and buying the e-book, and how your information is handled. Tap a box below to open it.</p>
     </div>
     <div class="legal-grid">
-      <article class="legal-doc reveal" id="terms">
-        <h3>Terms of Use</h3>
-        <p class="updated">Last updated: December 13, 2026</p>
+      <article class="legal-doc" id="terms">
+        <button type="button" class="legal-toggle" aria-expanded="false" aria-controls="terms-body">
+          <span class="legal-toggle-text">
+            <span class="legal-title">Terms of Use</span>
+            <span class="updated">Last updated: December 13, 2026 · <span class="legal-hint">Tap to open</span></span>
+          </span>
+          <span class="legal-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="legal-body" id="terms-body"><div class="legal-body-inner">
 
         <h4>1. About this website</h4>
         <p>This website presents <em>Life in Essential Oils</em>, a digital e-book by Sabino Junior about aromatherapy and everyday wellness rituals. By accessing this website or purchasing the e-book, you agree to these Terms of Use. If you do not agree, please do not use the website or complete a purchase.</p>
@@ -564,11 +594,18 @@
 
         <h4>8. Changes to these terms</h4>
         <p>These Terms of Use may be updated from time to time. The version published on this page, with its update date, is the one in force.</p>
+        </div></div>
       </article>
 
-      <article class="legal-doc reveal" id="privacy">
-        <h3>Privacy Policy</h3>
-        <p class="updated">Last updated: December 13, 2026</p>
+      <article class="legal-doc" id="privacy">
+        <button type="button" class="legal-toggle" aria-expanded="false" aria-controls="privacy-body">
+          <span class="legal-toggle-text">
+            <span class="legal-title">Privacy Policy</span>
+            <span class="updated">Last updated: December 13, 2026 · <span class="legal-hint">Tap to open</span></span>
+          </span>
+          <span class="legal-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="legal-body" id="privacy-body"><div class="legal-body-inner">
 
         <h4>1. What this website collects</h4>
         <p>This website is a presentation page for the e-book. It has no user accounts, contact forms, newsletter sign-ups or comment areas, and it does not ask you for personal information. This page does not set cookies and does not run analytics or advertising trackers.</p>
@@ -593,6 +630,7 @@
 
         <h4>8. Changes to this policy</h4>
         <p>This Privacy Policy may be updated from time to time to reflect changes to the website or legal requirements. The version published on this page, with its update date, is the one in force.</p>
+        </div></div>
       </article>
     </div>
   </div>
@@ -648,6 +686,37 @@
       answer.style.maxHeight = open ? answer.scrollHeight + 'px' : '0px';
     });
   });
+
+  function setLegal(doc, open){
+    var btn = doc.querySelector('.legal-toggle');
+    var body = doc.querySelector('.legal-body');
+    var hint = doc.querySelector('.legal-hint');
+    doc.classList.toggle('open', open);
+    btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    if (hint) hint.textContent = open ? 'Tap to close' : 'Tap to open';
+    body.style.maxHeight = open ? body.scrollHeight + 'px' : '0px';
+  }
+  document.querySelectorAll('.legal-doc').forEach(function(doc){
+    doc.querySelector('.legal-toggle').addEventListener('click', function(){
+      setLegal(doc, !doc.classList.contains('open'));
+    });
+  });
+  window.addEventListener('resize', function(){
+    document.querySelectorAll('.legal-doc.open .legal-body').forEach(function(body){
+      body.style.maxHeight = body.scrollHeight + 'px';
+    });
+  });
+  function openLegalFromHash(){
+    if (location.hash === '#terms' || location.hash === '#privacy') {
+      var doc = document.querySelector(location.hash);
+      if (doc) {
+        setLegal(doc, true);
+        setTimeout(function(){ doc.scrollIntoView({block:'start'}); }, 80);
+      }
+    }
+  }
+  window.addEventListener('hashchange', openLegalFromHash);
+  openLegalFromHash();
 
   var bar = document.getElementById('stickyBar');
   function onScroll(){
