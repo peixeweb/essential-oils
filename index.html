@@ -228,6 +228,21 @@
   .faq-answer{max-height:0;overflow:hidden;transition:max-height .4s ease}
   .faq-answer p{color:var(--muted);padding:0 4px 26px;max-width:64ch}
 
+  /* legal */
+  .legal{border-top:1px solid rgba(157,184,154,.18);padding:76px 0 84px}
+  .legal-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:44px;align-items:start}
+  .legal-doc{scroll-margin-top:28px}
+  .legal-doc h3{font-size:1.9rem;color:var(--gold-soft);margin-bottom:6px}
+  .legal-doc .updated{color:var(--sage);font-size:.88rem;margin-bottom:22px}
+  .legal-doc h4{font-family:var(--serif);font-size:1.22rem;font-weight:600;color:var(--cream);margin:24px 0 6px}
+  .legal-doc p,.legal-doc li{color:var(--muted);font-size:.94rem}
+  .legal-doc ul{margin:6px 0 6px 20px}
+  .legal-doc li{margin:4px 0}
+  .legal-doc a{color:var(--gold-soft);text-underline-offset:3px}
+  .footer-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 30px;margin-top:22px}
+  .footer-links a{color:var(--gold-soft);font-size:.95rem;text-underline-offset:4px}
+  .footer-links a:hover{color:var(--cream)}
+
   footer{border-top:1px solid rgba(157,184,154,.18);padding:44px 0 56px;text-align:center}
   footer .sig{font-family:var(--serif);font-style:italic;font-size:1.4rem;color:var(--gold-soft)}
   footer p{color:var(--muted);font-size:.88rem;margin:12px auto 0;max-width:72ch}
@@ -250,7 +265,9 @@
   @media (max-width:920px){
     section{padding:68px 0}
     .hero{padding:48px 0 72px}
-    .hero-grid,.familiar-grid,.offer-card{grid-template-columns:1fr}
+    .hero-grid,.familiar-grid,.offer-card,.legal-grid{grid-template-columns:1fr}
+    .legal{padding:60px 0 68px}
+    .legal-grid{gap:48px}
     .hero-art{max-width:560px}
     .familiar-photo{position:static}
     .ritual-grid{grid-template-columns:1fr 1fr}
@@ -510,10 +527,85 @@
   </div>
 </section>
 
+<section class="legal" aria-label="Terms of Use and Privacy Policy">
+  <div class="wrap">
+    <div class="reveal">
+      <p class="eyebrow">Legal</p>
+      <h2>Terms &amp; <em>privacy</em></h2>
+      <p class="lead">The rules for using this website and buying the e-book, and how your information is handled.</p>
+    </div>
+    <div class="legal-grid">
+      <article class="legal-doc reveal" id="terms">
+        <h3>Terms of Use</h3>
+        <p class="updated">Last updated: December 13, 2026</p>
+
+        <h4>1. About this website</h4>
+        <p>This website presents <em>Life in Essential Oils</em>, a digital e-book by Sabino Junior about aromatherapy and everyday wellness rituals. By accessing this website or purchasing the e-book, you agree to these Terms of Use. If you do not agree, please do not use the website or complete a purchase.</p>
+
+        <h4>2. Purchase and delivery</h4>
+        <p>The e-book is sold through Hotmart, an independent checkout and delivery platform. Payment, access to the digital file, invoicing and refund processing are handled by Hotmart under its own terms and policies. The price shown on this website is US$7.00, subject to change without prior notice; the price confirmed at Hotmart checkout is the one that applies.</p>
+        <p>Your purchase is covered by a 7-day guarantee: if the e-book is not what you expected, you may request a refund within 7 days of purchase through Hotmart, following Hotmart's refund procedure.</p>
+
+        <h4>3. License and intellectual property</h4>
+        <p>All content of this website and of the e-book — text, images and design — is protected by copyright and belongs to the author or its respective owners. Buying the e-book grants you a personal, non-transferable license to read it for your own use. You may not copy, reproduce, distribute, resell, share or publish the e-book or any part of it, in whole or in part, without prior written permission.</p>
+
+        <h4>4. Wellness disclaimer</h4>
+        <p>The e-book is for educational and self-care purposes only. Aromatherapy is a wellness practice; nothing on this website or in the e-book is medical advice, and it does not replace diagnosis, treatment or guidance from a qualified health professional. Results and experiences vary from person to person and no specific outcome is promised or guaranteed.</p>
+        <p>Always dilute essential oils as directed, test for skin sensitivity before use, and keep oils away from children and pets. If you are pregnant, breastfeeding, taking medication or have a health condition, consult a health professional before using essential oils. Stop use and seek medical advice if irritation or any adverse reaction occurs.</p>
+
+        <h4>5. Acceptable use</h4>
+        <p>You agree to use this website only for lawful purposes. You must not attempt to disrupt the website, access it in an unauthorized way, or use its content in a way that infringes the rights of the author or third parties.</p>
+
+        <h4>6. External links</h4>
+        <p>This website links to Hotmart for checkout. We are not responsible for the content, availability or practices of external websites, which are governed by their own terms and privacy policies.</p>
+
+        <h4>7. Limitation of liability</h4>
+        <p>To the fullest extent permitted by law, the author is not liable for indirect or consequential damages arising from the use of this website or the e-book, or from the misuse of essential oils contrary to the safety guidance provided. Nothing in these terms limits rights that cannot be limited under applicable consumer law.</p>
+
+        <h4>8. Changes to these terms</h4>
+        <p>These Terms of Use may be updated from time to time. The version published on this page, with its update date, is the one in force.</p>
+      </article>
+
+      <article class="legal-doc reveal" id="privacy">
+        <h3>Privacy Policy</h3>
+        <p class="updated">Last updated: December 13, 2026</p>
+
+        <h4>1. What this website collects</h4>
+        <p>This website is a presentation page for the e-book. It has no user accounts, contact forms, newsletter sign-ups or comment areas, and it does not ask you for personal information. This page does not set cookies and does not run analytics or advertising trackers.</p>
+
+        <h4>2. Purchases through Hotmart</h4>
+        <p>When you click a buy button, you are taken to Hotmart, which processes your order. Hotmart collects the data needed to complete the purchase — such as your name, email and payment details — as an independent platform, under its own privacy policy. We do not receive or store your payment card details. For questions about purchase data, access, correction or deletion, please use the support channels provided by Hotmart in your purchase confirmation.</p>
+
+        <h4>3. Technical data and third-party services</h4>
+        <p>Like most websites, the hosting service that delivers this page may automatically record basic technical information — such as IP address, browser type and access times — for security and operation purposes. This page also loads fonts from Google Fonts, which means Google may receive your IP address and browser information when the fonts are requested. These providers process such data under their own privacy policies.</p>
+
+        <h4>4. How information is used</h4>
+        <p>Any information handled in connection with this website is used only to operate the page, complete and support your purchase through Hotmart, comply with legal obligations, and protect against fraud or abuse. Your information is not sold.</p>
+
+        <h4>5. Your rights</h4>
+        <p>Depending on your location, data protection laws (such as Brazil's LGPD or the European GDPR) may grant you rights to access, correct, delete or restrict the use of your personal data, and to object to certain processing. For data processed by Hotmart or the other providers mentioned above, please exercise these rights directly with them through their official channels.</p>
+
+        <h4>6. Children</h4>
+        <p>This website and the e-book are intended for adults. Purchases should be made by people of legal age in their country of residence.</p>
+
+        <h4>7. Security</h4>
+        <p>Checkout is performed over Hotmart's secure infrastructure. While reasonable measures are taken to keep this website safe, no online transmission can be guaranteed to be completely secure.</p>
+
+        <h4>8. Changes to this policy</h4>
+        <p>This Privacy Policy may be updated from time to time to reflect changes to the website or legal requirements. The version published on this page, with its update date, is the one in force.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
 <footer>
   <div class="wrap">
     <p class="sig">Life in Essential Oils — by Sabino Junior</p>
     <p>Aromatherapy is a wellness practice. This e-book shares traditional uses and self-care rituals; it is not medical advice and does not replace diagnosis or treatment by a health professional. Always dilute essential oils as directed and check for sensitivities before use.</p>
+    <nav class="footer-links" aria-label="Legal">
+      <a href="#terms">Terms of Use</a>
+      <a href="#privacy">Privacy Policy</a>
+    </nav>
   </div>
 </footer>
 
